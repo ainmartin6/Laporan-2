@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Curriculum Vitae</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- CSS Terpisah -->
+    <link rel="stylesheet" href="stylee.css">
+</head>
+<body>
+
+<div class="cv">
+
+    <!-- HEADER -->
+    <div class="header">
+        <img src="fotoain.jpg" alt="Foto">
+        <div class="header-text">
+            <h1 id="nama"><b>AIN MARTHIN PASARIBU</b></h1>
+            <p>S1 TEKNIK INFORMATIKA</p>
+        </div>
+    </div>
+
+    <!-- ISI -->
+    <div class="content">
+
+        <!-- KIRI -->
+        <div class="left">
+            <div class="section">
+                <h3><b>KONTAK</b></h3>
+                <p><b>WhatsApp</b><br>+62 813 3249 7221</p>
+                <p><b>LinkedIn</b><br>Ain Marthin</p>
+                <p><b>Email</b><br>marthintamvan@gmail.com</p>
+                <p><b>Domisili</b><br>Medan</p>
+            </div>
+
+            <div class="section">
+                <h3><b>KEAHLIAN</b></h3>
+                <ul>
+                    <li>Coding  </li>
+                    <li>Analisis Data</li>
+                    <li>Komunikasi</li>
+                    <li>Kreatif</li>
+                    <li>Problem Solving</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h3><b>SOFTWARE</b></h3>
+                <ul>
+                    <li>Visual Studi Code</li>
+                    <li>MySQL</li>
+                    <li>Adobe XD</li>
+                    <li>Microsoft Office (Word, Excel, PowerPoint)</li>
+                    <li>Metasploit</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h3><b>PENDIDIKAN</b></h3>
+                <p><b>S1 Teknik Informatika</b></p>
+                <p>Harvard University</p>
+                <p>2015 – 2019</p>
+                <p>IPK 3.87</p>
+            </div>
+        </div>
+
+        <!-- KANAN -->
+        <div class="right">
+            <div class="section">
+                <h3><b>PROFIL</b></h3>
+                <p id="profil">
+                    Saya Ain Marthin, lulusan Sarjana Teknik Informatika dengan latar belakang pendidikan internasional dari Harvard University.
+                    Memiliki pengalaman yang luas dan mendalam di bidang Teknologi Informasi (IT),
+                    saya terbiasa menangani berbagai proyek berskala kecil hingga besar dengan pendekatan yang sistematis dan berbasis solusi. 
+                    Saya menguasai beragam skill IT seperti pengembangan perangkat lunak, pengelolaan basis data, jaringan komputer, serta analisis dan pemecahan masalah teknis. 
+                    Dengan kemampuan teknis yang kuat, cepat beradaptasi terhadap teknologi baru, 
+                    serta komitmen tinggi terhadap kualitas kerja, saya siap memberikan kontribusi maksimal dan profesional di lingkungan kerja yang dinamis.
+                </p>
+            </div>
+
+            <div class="section">
+                <h3><b>PENGALAMAN KERJA</b></h3>
+
+                <p><b>IT Systems & Network Engineer</b> (2020 – 2022)</p>
+                <p>TechNova Solutions Inc. – San Francisco, CA, USA</p>
+                <ul>
+                    <li>Merancang, mengembangkan, dan memelihara aplikasi berbasis web dan sistem enterprise.</li>
+                    <li>Menggunakan teknologi Java, JavaScript, REST API, MySQL, dan Docker untuk solusi yang scalable.</li>
+                    <li>Berkolaborasi dengan tim lintas fungsi (UI/UX, QA, DevOps) dalam lingkungan Agile/Scrum.</li>
+                </ul>
+
+                <p><b>IT Systems & Network Engineer</b> (2022 – 2024)</p>
+                <p>GlobalNet Technologies – New York, NY, USA</p>
+                <ul>
+                    <li>Mengelola dan memelihara infrastruktur jaringan dan server perusahaan.</li>
+                    <li>Implementasi Windows Server dan Linux Server untuk kebutuhan perusahaan.</li>
+                    <li>Menangani troubleshooting sistem dan jaringan dengan tingkat keberhasilan tinggi.</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h3><b>PELATIHAN KERJA</b></h3>
+                <p>Network & Cybersecurity Training – 2022</p>
+                <p>Cloud Computing & DevOps Training - 2023</p>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<!-- JavaScript + DOM Manipulation -->
+<script>
+    function ubahNama() {
+        document.getElementById("nama").innerHTML = "AIN MARTHIN PASARIBU";
+    }
+
+    function ubahProfil() {
+        document.getElementById("profil").innerHTML =
+            "Profil ini diubah menggunakan JavaScript dan DOM Manipulation.";
+    }
+</script>
+
+</body>
+</html>
